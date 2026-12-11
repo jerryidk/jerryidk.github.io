@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}{{ page.title }} · {{ config.title }}{% endblock %}
+{% block content %}
+<p class="cmd">$ ./{{ page.title }}</p>
+<p class="dim">{{ page.description }}</p>
+{{ page.content | safe }}
+<script src="{{ get_url(path='gadgets/' ~ page.extra.script) }}"></script>
+<p><a href="{{ get_url(path='@/gadgets/_index.md') }}">← all gadgets</a></p>
+{% endblock %}

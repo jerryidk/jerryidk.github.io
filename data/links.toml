@@ -1,0 +1,55 @@
+# The "ld.so.conf": places I load from. Add an entry; it shows up on /links.
+[[link]]
+name = "OSDev Wiki"
+url = "https://wiki.osdev.org"
+why = "wiki for OS development "
+kind = "os"
+
+[[link]]
+name = "uiCA"
+url = "https://uica.uops.info/"
+why = "a cycle-accurate basic-block throughput predictor"
+kind = "uarch"
+
+[[link]]
+name = "Phrack"
+url = "https://phrack.org"
+why = "hacker mag"
+kind = "security"
+
+[[link]]
+name = "unkernel.dev"
+url = "https://unkernel.dev/"
+why = "linux in wasm form"
+kind = "os"
+
+[[link]]
+name = "Terminal Trove"
+url = "https://terminaltrove.com/"
+why = "a curated catalog of terminal tools"
+kind = "tools"
+
+[[link]]
+name = "Tor Project"
+url = "https://www.torproject.org/"
+why = "Privacy OG"
+kind = "security"
+
+[[link]]
+name = "CS:APP"
+url = "https://csapp.cs.cmu.edu/"
+why = "Computer Systems: A Programmer's Perspective, the OG systems book"
+kind = "book"
+
+[[link]]
+name = "OSTEP"
+url = "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+why = "Operating Systems: Three Easy Pieces, free and the best intro to OS"
+kind = "book"
+
+
+[[link]]
+name = "3b1b"
+url = "https://www.youtube.com/c/3blue1brown"
+why = "Math explained elegantly"
+kind = "youtube"

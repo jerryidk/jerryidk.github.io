@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block title %}gadgets · {{ config.title }}{% endblock %}
+{% block content %}
+{{ m::region(seg="[vdso]", perm="rwx  small programs that run in your browser") }}
+<table class="maps">
+<tbody>
+{% for p in section.pages %}
+<tr><td>0x{{ loop.index }}000</td><td><a href="{{ p.permalink }}">{{ p.title }}</a></td><td class="dim">{{ p.description }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+{% endblock %}

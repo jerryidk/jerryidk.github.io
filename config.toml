@@ -1,35 +1,17 @@
-# The URL the site will be built for
 base_url = "https://jerryidk.github.io/"
-
-# Whether to automatically compile all Sass files in the sass directory
-compile_sass = true
-
-# Whether to build a search index to be used later on by a JavaScript library
+title = "jerry"
+compile_sass = false
 build_search_index = false
+generate_feed = true
 
-theme = "after-dark"
-
-taxonomies = [
-    # You can enable/disable RSS
-    {name = "categories", feed = true},
-    {name = "tags", feed = true},
-]
+taxonomies = [{name = "tags", feed = true}]
 
 [markdown]
 highlight_code = true
-hightlight_theme = "one-dark"
-
+highlight_theme = "css"
 
 [extra]
-# Put all your custom variables here
-license = "none" # blog license
-author = "Jerry"
-after_dark_menu = [
-    {url = "$BASE_URL", name = "Home"},
-    {url = "$BASE_URL/about", name = "About"},
-    {url = "$BASE_URL/tags", name = "Tags"},
-]
-
-after_dark_title = " Jerry's blog "
-latex = true
-codeblock = true
+author = "Jerry Zhang"
+github = "https://github.com/jerryidk"
+email = "jerry.zhang@utah.edu"
+phd_start_ts = 1704700800  # 2024-01-08, used for `uptime`

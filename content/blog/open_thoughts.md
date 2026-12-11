@@ -1,5 +1,6 @@
 +++
 title = "A less pragmatic approach towards academia"
+aliases = ["/open-thoughts/"]
 date = 2026-02-03
 draft = true
 +++

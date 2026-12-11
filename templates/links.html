@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block title %}links · {{ config.title }}{% endblock %}
+{% block content %}
+{{ m::region(seg="lib*.so", perm="r-x  ldd jerry") }}
+{% set d = load_data(path="data/links.toml") %}
+<ul class="ldd">
+{% for l in d.link %}
+<li><a href="{{ l.url }}">{{ l.name }}</a> <span class="dim">=&gt;</span> <span class="tag">{{ l.kind }}</span> {{ l.why }}</li>
+{% endfor %}
+</ul>
+{% endblock %}

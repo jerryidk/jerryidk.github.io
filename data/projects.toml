@@ -1,0 +1,41 @@
+[[project]]
+name = "DRAMHiT"
+what = "Hash tables at the speed of DRAM: ILP, prefetching, and µarch-aware layout to hit memory-bandwidth limits."
+stack = "C++ · PMU · microarchitecture"
+url = "https://github.com/mars-research/DRAMHiT"
+
+[[project]]
+name = "Hardware isolation"
+what = "A lightweight CPU extension for fine-grained in-kernel sandboxing, compared against Intel MPK and ARM MTE."
+stack = "gem5 · architecture · security"
+url = ""
+
+[[project]]
+name = "Atmosphere"
+what = "A formally verified microkernel. I worked on the memory manager and measured verification time."
+stack = "Rust · Verus · bare metal"
+url = "https://mars-research.github.io/projects/atmo/"
+
+[[project]]
+name = "TPM camera"
+what = "FPGA signal processing for a temporal pixel multiplexing sensor running at 10M frames/s."
+stack = "FPGA · Xilinx · VLSI"
+url = ""
+
+[[project]]
+name = "Rover"
+what = "Bare-metal STM32 firmware for a robotic rover."
+stack = "C · embedded"
+url = "https://github.com/jerryidk/Rover"
+
+[[project]]
+name = "VolumeRender"
+what = "A raycasting volumetric shader."
+stack = "C++ · OpenGL"
+url = "https://github.com/jerryidk/VolumeRender"
+
+[[project]]
+name = "Physical Base Renderer"
+what = "A physical based shader."
+stack = "C++ · OpenGL"
+url = "https://github.com/jerryidk/PBR"

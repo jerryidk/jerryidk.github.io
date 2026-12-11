@@ -1,0 +1,40 @@
+# Newest first. tags drive the "threads" filter on the homepage.
+[[paper]]
+title = "Understanding the Security Impact of CHERI on the Operating System Kernel"
+authors = "Zhaofeng Li, Jerry Zhang, Joshua Tlatelpa-Agustin, Xiangdong Chen, Anton Burtsev"
+venue = "ACSAC"
+year = 2025
+url = "https://ieeexplore.ieee.org/document/11391870"
+tags = ["isolation", "cheri"]
+
+[[paper]]
+title = "Atmosphere: Practical Verified Kernels with Rust and Verus"
+authors = "Xiangdong Chen, Zhaofeng Li, Jerry Zhang, Vikram Narayanan, Anton Burtsev"
+venue = "SOSP"
+year = 2025
+url = "https://dl.acm.org/doi/abs/10.1145/3731569.3764821"
+tags = ["verification", "kernel"]
+
+[[paper]]
+title = "Veld: Verified Linux Drivers"
+authors = "Xiangdong Chen, Zhaofeng Li, Jerry Zhang, Anton Burtsev"
+venue = "KISV"
+year = 2024
+url = "https://dl.acm.org/doi/10.1145/3698576.3698766"
+tags = ["verification", "kernel"]
+
+[[paper]]
+title = "Rust for Linux: Understanding Security Impact of Rust on the Linux Kernel"
+authors = "Zhaofeng Li, Vikram Narayanan, Xiangdong Chen, Jerry Zhang, Anton Burtsev"
+venue = "ACSAC"
+year = 2024
+url = "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10917595"
+tags = ["rust", "kernel"]
+
+[[paper]]
+title = "Temporal Pixel Multiplexing: A Novel Sensor for Very-High Speed Imaging with Variable Frame Depth"
+authors = "Ben Marsha, Nicola Guerrini, Seddik Benhamaddi, Iain Sedgwick, Nathan Nebeker, Jerry Zhang, Xiuyan Guo, Geoffrey Marchant"
+venue = "CERN"
+year = 2024
+url = "https://indico.cern.ch/event/1284854/contributions/5951342/attachments/2854244/4991146/TPM_Abstract.pdf"
+tags = ["hardware"]

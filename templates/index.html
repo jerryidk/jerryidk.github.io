@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block content %}
+{% set papers = load_data(path="data/papers.toml") %}
+{% set projects = load_data(path="data/projects.toml") %}
+{% set links = load_data(path="data/links.toml") %}
+{% set blog = get_section(path="blog/_index.md") %}
+{% set_global posts = [] %}{% for p in blog.pages %}{% if not p.extra.hidden %}{% set_global posts = posts | concat(with=p) %}{% endif %}{% endfor %}
+{% set quotes = load_data(path="data/quotes.toml") %}
+{% set gadgets = get_section(path="gadgets/_index.md") %}
+{% set up_days = ((now(timestamp=true) - config.extra.phd_start_ts) / 86400) | round(method="floor") | int %}
+{% set up_y = (up_days / 365) | round(method="floor") | int %}
+{% set up_m = ((up_days - up_y * 365) / 30.4) | round(method="floor") | int %}
+
+<p class="cmd">$ cat /proc/jerry/status</p>
+<dl class="status">
+  <dt>Name:</dt>    <dd>Jerry Zhang</dd>
+  <dt>State:</dt>   <dd><span class="ok">R (running)</span> PhD, Computer Science, University of Utah</dd>
+  <dt>Uptime:</dt>  <dd>{{ up_y }}y {{ up_m }}m since PhD start</dd>
+  <dt>PPid:</dt>    <dd><a href="https://mars-research.github.io/">mars-research</a> (advisor: Anton Burtsev)</dd>
+  <dt>Threads:</dt> <dd>low-overhead hardware isolation · µarch-aware data structures · verified systems</dd>
+  <dt>Shm:</dt>     <dd class="dim">shared with parent: verified kernels in Rust + Verus · Rust in Linux · CHERI capabilities · driver isolation</dd>
+</dl>
+
+<figure class="bio" id="bio" title="click for another">
+{% for q in quotes.quote %}<blockquote {% if not loop.first %}hidden{% endif %}><p>“{{ q.text }}”</p><figcaption class="dim mono">— {{ q.who }}</figcaption></blockquote>{% endfor %}
+</figure>
+<script>(()=>{const q=[...document.querySelectorAll('#bio blockquote')];if(q.length<2)return;let i=Math.random()*q.length|0;
+const show=()=>q.forEach((e,k)=>e.hidden=k!==i);show();document.getElementById('bio').onclick=()=>{i=(i+1)%q.length;show()}})()</script>
+
+<p class="cmd">$ cat /proc/jerry/maps</p>
+<table class="maps">
+<thead><tr><th>address</th><th>perm</th><th>segment</th><th>mapping</th><th class="r">size</th></tr></thead>
+<tbody>
+<tr><td>00401000</td><td>r-x</td><td>.text</td><td><a href="{{ get_url(path='@/research.md') }}">research</a><span class="note">executable work</span></td><td class="r">{{ papers.paper | length }} papers</td></tr>
+<tr><td>00604000</td><td>rw-</td><td>.data</td><td><a href="{{ get_url(path='@/projects.md') }}">projects</a><span class="note">mutable state</span></td><td class="r">{{ projects.project | length }} objs</td></tr>
+<tr><td>00608000</td><td>r--</td><td>.rodata</td><td><a href="{{ get_url(path='@/cv.md') }}">cv</a><span class="note">constant, mostly</span></td><td class="r">1 pdf</td></tr>
+<tr><td>01a2c000</td><td>rw-</td><td>[heap]</td><td><a href="{{ get_url(path='@/blog/_index.md') }}">blog</a><span class="note">grows ↑, leaks a bit</span></td><td class="r">{{ posts | length }} posts</td></tr>
+<tr><td>7ffc0000</td><td>rw-</td><td>[stack]</td><td><a href="{{ get_url(path='@/quotes.md') }}">quotes</a><span class="note">what others have pushed onto me, LIFO</span></td><td class="r">{{ quotes.quote | length }} frames</td></tr>
+<tr><td>7f3c00000000</td><td>r-x</td><td>lib*.so</td><td><a href="{{ get_url(path='@/links.md') }}">links</a><span class="note">things I dynamically link against</span></td><td class="r">{{ links.link | length }} libs</td></tr>
+<tr><td>7ffd8000</td><td>rwx</td><td>[vdso]</td><td><a href="{{ get_url(path='@/gadgets/_index.md') }}">gadgets</a><span class="note">small things that run in your browser</span></td><td class="r">{{ gadgets.pages | length }} progs</td></tr>
+<tr><td>ffff8000</td><td>---</td><td>[kernel]</td><td><a href="{{ get_url(path='@/about.md') }}">about</a><span class="note">ring 0, ask nicely</span></td><td class="r">—</td></tr>
+</tbody>
+</table>
+
+<p class="cmd">$ dmesg | tail -4</p>
+<ul class="log">
+{% for p in posts | slice(end=2) %}<li><span class="dim">[{{ p.date }}]</span> blog: <a href="{{ p.permalink }}">{{ p.title }}</a></li>{% endfor %}
+{% for p in papers.paper | slice(end=2) %}<li><span class="dim">[{{ p.year }}]</span> paper: {{ p.title }} <span class="dim">@{{ p.venue }}</span></li>{% endfor %}
+</ul>
+{% endblock %}

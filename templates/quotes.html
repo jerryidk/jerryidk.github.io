@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block title %}quotes · {{ config.title }}{% endblock %}
+{% block content %}
+{{ m::region(seg="[stack]", perm="rw-  bt full") }}
+{% set d = load_data(path="data/quotes.toml") %}
+<div class="bt">
+{% for q in d.quote | reverse %}
+<blockquote><span class="dim mono">#{{ loop.index0 }}</span><p>“{{ q.text }}”</p><figcaption class="dim mono">— {{ q.who }}</figcaption></blockquote>
+{% endfor %}
+</div>
+{% endblock %}

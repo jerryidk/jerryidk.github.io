@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block title %}blog · {{ config.title }}{% endblock %}
+{% block content %}
+{{ m::region(seg="[heap]", perm="rw-  git log --oneline") }}
+<ul class="gitlog">
+{% for p in section.pages %}{% if p.extra.hidden %}{% continue %}{% endif %}
+<li><span class="hash">{{ get_hash(literal=p.permalink, sha_type=256, base64=false) | truncate(length=7, end="") }}</span> <span class="dim">{{ p.date }}</span> <a href="{{ p.permalink }}">{{ p.title }}</a></li>
+{% endfor %}
+</ul>
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block title %}research · {{ config.title }}{% endblock %}
+{% block content %}
+{{ m::region(seg=".text", perm="r-x  executable work") }}
+{% set papers = load_data(path="data/papers.toml") %}
+<ol class="pubs">
+{% for p in papers.paper %}
+<li>
+  <a class="t" href="{{ p.url }}">{{ p.title }}</a>
+  <div class="au">{{ p.authors | replace(from="Jerry Zhang", to="<b>Jerry Zhang</b>") | safe }}</div>
+  <div class="meta"><span class="venue">{{ p.venue }} {{ p.year }}</span>{% for t in p.tags %} <span class="tag">{{ t }}</span>{% endfor %}</div>
+</li>
+{% endfor %}
+</ol>
+<p class="dim">Service: EuroSys 2024 Shadow PC.</p>
+{% endblock %}

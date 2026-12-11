@@ -1,0 +1,25 @@
+# Homepage bio quotes. Click the quote to cycle; one is picked at random on load.
+# Replace these placeholders with real quotes.
+[[quote]]
+text = "Time you enjoy wasting is not wasted time."
+who = "John Lennon"
+
+[[quote]]
+text = "It’s my failure to sound like my heroes that’s allowed me to sound like myself."
+who = "John Mayer"
+
+[[quote]]
+text = "All truly great thoughts are conceived while walking."
+who = "Friedrich Nietzsche" 
+
+[[quote]]
+text = "Success is 1% inspiration, 98% perspiration, and 2% attention to detail." 
+who = "Phil Dunphy"
+
+[[quote]]
+text = "Physics is like sex: sure, it may give some practical results, but that's not why we do it."
+who = "Richard P. Feynman" 
+
+[[quote]]
+text = "All correct reasoning is a grand system of tautologies, but only God can make direct use of that fact."
+who = "Hilbert A. Simon, The Science of Artificial"

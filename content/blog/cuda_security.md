@@ -1,9 +1,13 @@
 
 +++
 title = "Cuda security"
+aliases = ["/cuda-security/"]
 date = 2026-01-09
 [taxonomies]
 tags = ["none"]
+
+[extra]
+hidden = true   # unlisted everywhere + robots noindex; remove to publish
 +++
 
 Some notes on cuda

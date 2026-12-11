@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ config.title }}{% endblock %}</title>
+{% if page and page.extra.hidden %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<link rel="stylesheet" href="{{ get_url(path='css/site.css') }}">
+<link rel="alternate" type="application/atom+xml" href="{{ get_url(path='atom.xml') }}">
+</head>
+<body>
+<header class="top">
+  <a class="who" href="{{ config.base_url }}">jerry@mars</a><span class="dim">:~$</span>
+  <nav>
+    <a href="{{ get_url(path='@/research.md') }}">research</a>
+    <a href="{{ get_url(path='@/projects.md') }}">projects</a>
+    <a href="{{ get_url(path='@/blog/_index.md') }}">blog</a>
+    <a href="{{ get_url(path='@/gadgets/_index.md') }}">gadgets</a>
+    <a href="{{ get_url(path='@/links.md') }}">links</a>
+    <a href="{{ get_url(path='@/quotes.md') }}">quotes</a>
+    <a href="{{ get_url(path='@/cv.md') }}">cv</a>
+  </nav>
+</header>
+<main>
+{% block content %}{% endblock %}
+</main>
+<footer class="dim">
+  <span>exit(0)</span> · <a href="{{ config.extra.github }}">github</a> · <a href="mailto:{{ config.extra.email }}">mail</a> · <a href="{{ get_url(path='atom.xml') }}">rss</a>
+</footer>
+</body>
+</html>

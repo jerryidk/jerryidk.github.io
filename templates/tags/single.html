@@ -1,0 +1,2 @@
+{% extends "base.html" %}
+{% block content %}<h1>#{{ term.name }}</h1><ul>{% for p in term.pages %}{% if p.extra.hidden %}{% continue %}{% endif %}<li><a href="{{ p.permalink }}">{{ p.title }}</a></li>{% endfor %}</ul>{% endblock %}

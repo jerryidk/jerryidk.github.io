@@ -1,5 +1,6 @@
 +++
 title = "Some"
+aliases = ["/linux-memalloc/"]
 date = 2026-01-09
 draft = true
 +++

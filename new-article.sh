@@ -7,7 +7,7 @@ if [ -z "$1" ]; then
 fi
 
 SLUG=$1
-FILENAME="content/$SLUG.md"
+FILENAME="content/blog/$SLUG.md"
 DATE=$(date +%Y-%m-%d)
 # Simple title case conversion: "my-post" -> "My Post"
 TITLE=$(echo $SLUG | sed 's/-/ /g' | sed -e 's/\b\(.\)/\u\1/g')

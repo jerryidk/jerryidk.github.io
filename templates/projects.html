@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block title %}projects · {{ config.title }}{% endblock %}
+{% block content %}
+{{ m::region(seg=".data", perm="rw-  mutable state") }}
+{% set d = load_data(path="data/projects.toml") %}
+<div class="cards">
+{% for p in d.project %}
+<div class="card">
+  <div class="name">{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</div>
+  <p>{{ p.what }}</p>
+  <div class="dim mono">{{ p.stack }}</div>
+</div>
+{% endfor %}
+</div>
+<p class="dim">More on <a href="{{ config.extra.github }}">github</a>.</p>
+{% endblock %}

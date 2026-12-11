@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block title %}cv · {{ config.title }}{% endblock %}
+{% block content %}
+{{ m::region(seg=".rodata", perm="r--  constant, mostly") }}
+<p><a href="{{ get_url(path='cv.pdf') }}">download cv.pdf</a></p>
+<object class="pdf" data="{{ get_url(path='cv.pdf') }}" type="application/pdf"></object>
+{% endblock %}
