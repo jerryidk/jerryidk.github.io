@@ -47,9 +47,14 @@ url = "https://pages.cs.wisc.edu/~remzi/OSTEP/"
 why = "Operating Systems: Three Easy Pieces, free and the best intro to OS"
 kind = "book"
 
-
 [[link]]
 name = "3b1b"
 url = "https://www.youtube.com/c/3blue1brown"
 why = "Math explained elegantly"
 kind = "youtube"
+
+[[link]]
+name = "arch wiki"
+url = "https://dranirbanchakraborty.com/learn/computer-architecture"
+why = "computer arch fundamentals by an intel engineer"
+kind = "website"
