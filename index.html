@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jerry</title>
+
+<link rel="stylesheet" href="https://jerryidk.github.io/css/site.css">
+<link rel="alternate" type="application/atom+xml" href="https://jerryidk.github.io/atom.xml">
+</head>
+<body>
+<header class="top">
+  <a class="who" href="https:&#x2F;&#x2F;jerryidk.github.io&#x2F;">jerry@mars</a><span class="dim">:~$</span>
+  <nav>
+    <a href="https://jerryidk.github.io/research/">research</a>
+    <a href="https://jerryidk.github.io/projects/">projects</a>
+    <a href="https://jerryidk.github.io/blog/">blog</a>
+    <a href="https://jerryidk.github.io/gadgets/">gadgets</a>
+    <a href="https://jerryidk.github.io/links/">links</a>
+    <a href="https://jerryidk.github.io/quotes/">quotes</a>
+    <a href="https://jerryidk.github.io/cv/">cv</a>
+  </nav>
+</header>
+<main>
+
+
+
+
+
+
+
+
+
+
+
+
+<p class="cmd">$ cat /proc/jerry/status</p>
+<dl class="status">
+  <dt>Name:</dt>    <dd>Jerry Zhang</dd>
+  <dt>State:</dt>   <dd><span class="ok">R (running)</span> PhD, Computer Science, University of Utah</dd>
+  <dt>Uptime:</dt>  <dd>2y 11m since PhD start</dd>
+  <dt>PPid:</dt>    <dd><a href="https://mars-research.github.io/">mars-research</a> (advisor: Anton Burtsev)</dd>
+  <dt>Threads:</dt> <dd>low-overhead hardware isolation · µarch-aware data structures · verified systems</dd>
+  <dt>Shm:</dt>     <dd class="dim">shared with parent: verified kernels in Rust + Verus · Rust in Linux · CHERI capabilities · driver isolation</dd>
+</dl>
+
+<figure class="bio" id="bio" title="click for another">
+<blockquote ><p>“Time you enjoy wasting is not wasted time.”</p><figcaption class="dim mono">— John Lennon</figcaption></blockquote><blockquote hidden><p>“It’s my failure to sound like my heroes that’s allowed me to sound like myself.”</p><figcaption class="dim mono">— John Mayer</figcaption></blockquote><blockquote hidden><p>“All truly great thoughts are conceived while walking.”</p><figcaption class="dim mono">— Friedrich Nietzsche</figcaption></blockquote><blockquote hidden><p>“Success is 1% inspiration, 98% perspiration, and 2% attention to detail.”</p><figcaption class="dim mono">— Phil Dunphy</figcaption></blockquote><blockquote hidden><p>“Physics is like sex: sure, it may give some practical results, but that&#x27;s not why we do it.”</p><figcaption class="dim mono">— Richard P. Feynman</figcaption></blockquote><blockquote hidden><p>“All correct reasoning is a grand system of tautologies, but only God can make direct use of that fact.”</p><figcaption class="dim mono">— Hilbert A. Simon, The Science of Artificial</figcaption></blockquote>
+</figure>
+<script>(()=>{const q=[...document.querySelectorAll('#bio blockquote')];if(q.length<2)return;let i=Math.random()*q.length|0;
+const show=()=>q.forEach((e,k)=>e.hidden=k!==i);show();document.getElementById('bio').onclick=()=>{i=(i+1)%q.length;show()}})()</script>
+
+<p class="cmd">$ cat /proc/jerry/maps</p>
+<table class="maps">
+<thead><tr><th>address</th><th>perm</th><th>segment</th><th>mapping</th><th class="r">size</th></tr></thead>
+<tbody>
+<tr><td>00401000</td><td>r-x</td><td>.text</td><td><a href="https://jerryidk.github.io/research/">research</a><span class="note">executable work</span></td><td class="r">5 papers</td></tr>
+<tr><td>00604000</td><td>rw-</td><td>.data</td><td><a href="https://jerryidk.github.io/projects/">projects</a><span class="note">mutable state</span></td><td class="r">7 objs</td></tr>
+<tr><td>00608000</td><td>r--</td><td>.rodata</td><td><a href="https://jerryidk.github.io/cv/">cv</a><span class="note">constant, mostly</span></td><td class="r">1 pdf</td></tr>
+<tr><td>01a2c000</td><td>rw-</td><td>[heap]</td><td><a href="https://jerryidk.github.io/blog/">blog</a><span class="note">grows ↑, leaks a bit</span></td><td class="r">0 posts</td></tr>
+<tr><td>7ffc0000</td><td>rw-</td><td>[stack]</td><td><a href="https://jerryidk.github.io/quotes/">quotes</a><span class="note">what others have pushed onto me, LIFO</span></td><td class="r">6 frames</td></tr>
+<tr><td>7f3c00000000</td><td>r-x</td><td>lib*.so</td><td><a href="https://jerryidk.github.io/links/">links</a><span class="note">things I dynamically link against</span></td><td class="r">10 libs</td></tr>
+<tr><td>7ffd8000</td><td>rwx</td><td>[vdso]</td><td><a href="https://jerryidk.github.io/gadgets/">gadgets</a><span class="note">small things that run in your browser</span></td><td class="r">5 progs</td></tr>
+<tr><td>ffff8000</td><td>---</td><td>[kernel]</td><td><a href="https://jerryidk.github.io/about/">about</a><span class="note">ring 0, ask nicely</span></td><td class="r">—</td></tr>
+</tbody>
+</table>
+
+<p class="cmd">$ dmesg | tail -4</p>
+<ul class="log">
+
+<li><span class="dim">[2025]</span> paper: Understanding the Security Impact of CHERI on the Operating System Kernel <span class="dim">@ACSAC</span></li><li><span class="dim">[2025]</span> paper: Atmosphere: Practical Verified Kernels with Rust and Verus <span class="dim">@SOSP</span></li>
+</ul>
+
+</main>
+<footer class="dim">
+  <span>exit(0)</span> · <a href="https:&#x2F;&#x2F;github.com&#x2F;jerryidk">github</a> · <a href="mailto:jerry.zhang@utah.edu">mail</a> · <a href="https://jerryidk.github.io/atom.xml">rss</a>
+</footer>
+</body>
+</html>

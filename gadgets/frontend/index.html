@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>x86 frontend · jerry</title>
+
+<link rel="stylesheet" href="https://jerryidk.github.io/css/site.css">
+<link rel="alternate" type="application/atom+xml" href="https://jerryidk.github.io/atom.xml">
+</head>
+<body>
+<header class="top">
+  <a class="who" href="https:&#x2F;&#x2F;jerryidk.github.io&#x2F;">jerry@mars</a><span class="dim">:~$</span>
+  <nav>
+    <a href="https://jerryidk.github.io/research/">research</a>
+    <a href="https://jerryidk.github.io/projects/">projects</a>
+    <a href="https://jerryidk.github.io/blog/">blog</a>
+    <a href="https://jerryidk.github.io/gadgets/">gadgets</a>
+    <a href="https://jerryidk.github.io/links/">links</a>
+    <a href="https://jerryidk.github.io/quotes/">quotes</a>
+    <a href="https://jerryidk.github.io/cv/">cv</a>
+  </nav>
+</header>
+<main>
+
+<p class="cmd">$ ./x86 frontend</p>
+<p class="dim">a tiny x86-64 CPU: watch raw bytes get fetched, length-decoded, split into fields, turned into µops, and executed</p>
+<p><button id="fe-step" class="gadget-btn">step</button> <button id="fe-run" class="gadget-btn">run</button> <button id="fe-reset" class="gadget-btn">reset</button>
+<span class="mono dim legend"><span class="f-rex">REX</span> <span class="f-op">opcode</span> <span class="f-modrm">ModRM</span> <span class="f-imm">imm/rel</span></span></p>
+<pre id="fe" class="gadget-screen fe"></pre>
+<p>The program sums 5+4+3+2+1 in a loop and exits with the result (<code>echo $?</code> → 15). x86 instructions are 1–15 bytes long, so the front end cannot tell where an instruction ends until it has read the prefixes, the opcode and, when present, the ModRM byte. That length-decode step is the main reason x86 decoders are expensive, and why real cores cache decoded µops.</p>
+<p>The emulator understands only the 7 encodings in this program: <code>xor</code>/<code>add</code>/<code>mov r/m,r</code> (ModRM, register form), <code>mov r32,imm32</code>, <code>dec r/m32</code> (<code>FF /1</code>), <code>jnz rel8</code>, and <code>syscall</code>.</p>
+
+<script src="https://jerryidk.github.io/gadgets/frontend.js"></script>
+<p><a href="https://jerryidk.github.io/gadgets/">← all gadgets</a></p>
+
+</main>
+<footer class="dim">
+  <span>exit(0)</span> · <a href="https:&#x2F;&#x2F;github.com&#x2F;jerryidk">github</a> · <a href="mailto:jerry.zhang@utah.edu">mail</a> · <a href="https://jerryidk.github.io/atom.xml">rss</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+<title>jerry</title>
+<link href="https://jerryidk.github.io/atom.xml" rel="self" type="application/atom+xml"/>
+<link href="https://jerryidk.github.io/"/>
+<updated>2026-01-09T00:00:00+00:00</updated>
+<id>https://jerryidk.github.io/atom.xml</id>
+
+<entry>
+<title>About</title>
+<published>2024-10-21T00:00:00+00:00</published>
+<updated>2024-10-21T00:00:00+00:00</updated>
+<author><name>Jerry Zhang</name></author>
+<link rel="alternate" href="https://jerryidk.github.io/about/" type="text/html"/>
+<id>https://jerryidk.github.io/about/</id>
+<content type="html">&lt;p&gt;This webpages will be used to document some scribbles...
+Hopefully, I can adopt the habit of writing (regardless how bad it is). 
+I wrote a lot of shitty notes over phd, my hope is to use 
+this website to keep tracks of some of them, so don&#x27;t mind me if some of 
+the writing is straight-up incomprehensive. The goal here is to beat the
+idiocracy of perfectionalism. &lt;&#x2F;p&gt;
+&lt;span id=&quot;continue-reading&quot;&gt;&lt;&#x2F;span&gt;
+&lt;p&gt;Wow, you got here, you must be pretty bored. I got nothing else for you, 
+but some informations about myself. I am currently a Phd student studying 
+computer system, mostly low-level stuff like OS, microarchitecture, virtual machines.&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;Email: &lt;a href=&quot;https:&#x2F;&#x2F;jerryidk.github.io&#x2F;about&#x2F;jerry.zhang@utah.edu&quot;&gt;jerry.zhang@utah.edu&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;Github: &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;jerryidk&quot;&gt;https:&#x2F;&#x2F;github.com&#x2F;jerryidk&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;My CV: &lt;a href=&quot;&#x2F;cv.pdf&quot;&gt;CV&lt;&#x2F;a&gt; &lt;&#x2F;li&gt;
+&lt;li&gt;Some Publication: &lt;a href=&quot;https:&#x2F;&#x2F;scholar.google.com&#x2F;citations?user=TpxF7_wAAAAJ&quot;&gt;google scholar&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+</content>
+</entry>
+</feed>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pagewalk · jerry</title>
+
+<link rel="stylesheet" href="https://jerryidk.github.io/css/site.css">
+<link rel="alternate" type="application/atom+xml" href="https://jerryidk.github.io/atom.xml">
+</head>
+<body>
+<header class="top">
+  <a class="who" href="https:&#x2F;&#x2F;jerryidk.github.io&#x2F;">jerry@mars</a><span class="dim">:~$</span>
+  <nav>
+    <a href="https://jerryidk.github.io/research/">research</a>
+    <a href="https://jerryidk.github.io/projects/">projects</a>
+    <a href="https://jerryidk.github.io/blog/">blog</a>
+    <a href="https://jerryidk.github.io/gadgets/">gadgets</a>
+    <a href="https://jerryidk.github.io/links/">links</a>
+    <a href="https://jerryidk.github.io/quotes/">quotes</a>
+    <a href="https://jerryidk.github.io/cv/">cv</a>
+  </nav>
+</header>
+<main>
+
+<p class="cmd">$ ./pagewalk</p>
+<p class="dim">split an x86-64 virtual address into its 4-level page-table indices</p>
+<input id="va" class="gadget-input" value="0xffff888012345678" spellcheck="false">
+<pre id="walk" class="gadget-screen"></pre>
+<p>The MMU walks CR3 → PML4 → PDPT → PD → PT. Each level is indexed by 9 bits, and the low 12 bits are the page offset. Bits 63..48 must be a sign extension of bit 47, or the address is non-canonical and triggers a #GP.</p>
+
+<script src="https://jerryidk.github.io/gadgets/pagewalk.js"></script>
+<p><a href="https://jerryidk.github.io/gadgets/">← all gadgets</a></p>
+
+</main>
+<footer class="dim">
+  <span>exit(0)</span> · <a href="https:&#x2F;&#x2F;github.com&#x2F;jerryidk">github</a> · <a href="mailto:jerry.zhang@utah.edu">mail</a> · <a href="https://jerryidk.github.io/atom.xml">rss</a>
+</footer>
+</body>
+</html>

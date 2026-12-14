@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cuda security · jerry</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="https://jerryidk.github.io/css/site.css">
+<link rel="alternate" type="application/atom+xml" href="https://jerryidk.github.io/atom.xml">
+</head>
+<body>
+<header class="top">
+  <a class="who" href="https:&#x2F;&#x2F;jerryidk.github.io&#x2F;">jerry@mars</a><span class="dim">:~$</span>
+  <nav>
+    <a href="https://jerryidk.github.io/research/">research</a>
+    <a href="https://jerryidk.github.io/projects/">projects</a>
+    <a href="https://jerryidk.github.io/blog/">blog</a>
+    <a href="https://jerryidk.github.io/gadgets/">gadgets</a>
+    <a href="https://jerryidk.github.io/links/">links</a>
+    <a href="https://jerryidk.github.io/quotes/">quotes</a>
+    <a href="https://jerryidk.github.io/cv/">cv</a>
+  </nav>
+</header>
+<main>
+
+<article>
+<h1>Cuda security</h1>
+<p class="dim mono">2026-01-09 · <a href="https://jerryidk.github.io/tags/none/">#none</a> </p>
+<p>Some notes on cuda</p>
+<span id="continue-reading"></span>
+<p>A promising area is to understand security vulnerabilities in CUDA applications. This includes understanding how to secure CUDA applications against common security threats such as buffer overflows, memory leaks, and race conditions. Additionally, it is important to understand how to secure CUDA applications against malicious actors who may attempt to exploit vulnerabilities in the application.</p>
+<p>Two major security area is GPU kernel boundary between host and device. GPU kernel is inheritantly unsafe, an example: </p>
+<p>A natural solution is to use formal verification tool such VerCos. There is also another group attempt to use LLM to automatically generate gpu kernel while using formal verification tool to verify correctness of generated program.</p>
+<p>However, beyond just the kernel, interaction between host and device also have security vulunabilities.</p>
+<ul>
+<li>Rust support for GPU ecosystem is <a href="https://rust-gpu.github.io/blog/2025/07/25/rust-on-every-gpu">maturing</a></li>
+<li></li>
+</ul>
+<h2 id="rust-vs-c">Rust vs C++</h2>
+<p>Compare RustCuda to C++ same kernel and host program computing add.</p>
+
+</article>
+
+</main>
+<footer class="dim">
+  <span>exit(0)</span> · <a href="https:&#x2F;&#x2F;github.com&#x2F;jerryidk">github</a> · <a href="mailto:jerry.zhang@utah.edu">mail</a> · <a href="https://jerryidk.github.io/atom.xml">rss</a>
+</footer>
+</body>
+</html>
